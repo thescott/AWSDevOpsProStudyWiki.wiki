@@ -14,5 +14,7 @@ Termination policies as defined by AWS: An ordered list of criteria used for sel
 3. If there are multiple instances that use the oldest launch configuration, determine which unprotected instances are closest to the next billing hour. (This helps you maximize the use of your EC2 instances and manage your Amazon EC2 usage costs.) If there is one such instance, terminate it.
 
 4. If there is more than one unprotected instance closest to the next billing hour, select one of these instances at random.
+
+
 ![Default Policy flowchart from AWS ](https://docs.aws.amazon.com/autoscaling/ec2/userguide/images/termination-policy-default-flowchart-diagram.png)
 
