@@ -1,9 +1,11 @@
 Welcome to my AWS DevOps Pro Study Wiki. 
 As said on page one read at your own risk.
-I will be updating as I feel like it or depending on my work load I may end up not updating at all.  
+I will be updating as I feel like it or depending on my workload I may end up not updating at all.  
 
 **Contents**
 
 [AS Launch Configs ](https://github.com/thescott/AWSDevOpsProStudyWiki/wiki/Autoscaling-Launch-Configs)
 
 [AS Groups](https://github.com/thescott/AWSDevOpsProStudyWiki/wiki/Autoscaling-Groups)
+
+[https://github.com/thescott/AWSDevOpsProStudyWiki/wiki/Default-Auto-Scaling-Termination-Policy](Default Auto Scaling Termination Policy)
