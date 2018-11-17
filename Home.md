@@ -9,3 +9,5 @@ I will be updating as I feel like it or depending on my workload I may end up no
 [AS Groups](https://github.com/thescott/AWSDevOpsProStudyWiki/wiki/Autoscaling-Groups)
 
 [Default Auto Scaling Termination Policy](https://github.com/thescott/AWSDevOpsProStudyWiki/wiki/Default-Auto-Scaling-Termination-Policy)
+
+[Other AS Termination policies](https://github.com/thescott/AWSDevOpsProStudyWiki/wiki/Other-autoscaling-termination-policies)
