@@ -4,6 +4,8 @@ I will be updating as I feel like it or depending on my workload I may end up no
 
 **Contents**
 
+# AutoScaling Topics
+
 [AS Launch Configs ](https://github.com/thescott/AWSDevOpsProStudyWiki/wiki/Autoscaling-Launch-Configs)
 
 [AS Groups](https://github.com/thescott/AWSDevOpsProStudyWiki/wiki/Autoscaling-Groups)
@@ -11,3 +13,5 @@ I will be updating as I feel like it or depending on my workload I may end up no
 [Default Auto Scaling Termination Policy](https://github.com/thescott/AWSDevOpsProStudyWiki/wiki/Default-Auto-Scaling-Termination-Policy)
 
 [Other AS Termination policies](https://github.com/thescott/AWSDevOpsProStudyWiki/wiki/Other-autoscaling-termination-policies)
+
+[AS Lifecycle Hooks and Suspending Processes](https://github.com/thescott/AWSDevOpsProStudyWiki/wiki/Autoscaling-Lifecycle-Hooks-and-Suspending-Processes)
