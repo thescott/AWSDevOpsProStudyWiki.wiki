@@ -15,3 +15,5 @@ I will be updating as I feel like it or depending on my workload I may end up no
 [Other AS Termination policies](https://github.com/thescott/AWSDevOpsProStudyWiki/wiki/Other-autoscaling-termination-policies)
 
 [AS Lifecycle Hooks and Suspending Processes](https://github.com/thescott/AWSDevOpsProStudyWiki/wiki/Autoscaling-Lifecycle-Hooks-and-Suspending-Processes)
+
+### Health Checks
