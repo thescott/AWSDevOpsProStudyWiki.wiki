@@ -17,3 +17,5 @@ I will be updating as I feel like it or depending on my workload I may end up no
 [AS Lifecycle Hooks and Suspending Processes](https://github.com/thescott/AWSDevOpsProStudyWiki/wiki/Autoscaling-Lifecycle-Hooks-and-Suspending-Processes)
 
 ### Health Checks
+
+[Using EC2 Health Checks](https://github.com/thescott/AWSDevOpsProStudyWiki/wiki/EC2-Health-Checks)
