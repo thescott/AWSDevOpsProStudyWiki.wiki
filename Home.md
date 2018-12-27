@@ -23,3 +23,5 @@ I will be updating as I feel like it or depending on my workload I may end up no
 ### ELB Concepts 
 
 [ELB Concepts ](https://github.com/thescott/AWSDevOpsProStudyWiki/wiki/ELB-Concepts)
+
+### EC2 backup methodologies 
